@@ -24,16 +24,10 @@ Postdoc:
     desc: Josh is working to engineer novel H3N2 influenza vaccine candidates, and is investigating the relationship between mucosal/systemic B cell responses.
   - name: Atsuhiro Yasuhara
     img: ../../img/people/Atsuhiro.jpg
-    desc: Atsu is working to explore antibodies showing cross-reactivity against a broad range of coronaviruses, and develop the universal coronavirus vaccine.
-  - name: Sean Nelson
-    img: ../../img/people/people.jpeg
-    desc:      
+    desc: Atsu is working to explore antibodies showing cross-reactivity against a broad range of coronaviruses, and develop the universal coronavirus vaccine.     
   - name: Dalton Towers
     img: ../../img/people/Dalton.jpeg
     desc: Dalton investigates the abundance, selection, stability, and specificity of antibodies and their corresponding B cells elicited by vaccination and infection. His previous research centered on immunoproteomics, antibody developability, and diagnostic applications.
-  - name: Jordan Chervin
-    img: ../../img/people/Jordan.jpeg
-    desc: Jordan is a bioinformatics analyst in the Wilson Lab.
   - name: Chloe Troxell
     img: ../../img/people/people.jpeg
     desc: Chloe is a bioinformatics analyst in the Wilson Lab.
@@ -42,6 +36,9 @@ Group:
     img: ../../img/people/people.jpeg
     desc: Research technician
   - name: Min Huang
+    img: ../../img/people/people.jpeg
+    desc: Research technician
+  - name: Jasmine Ho
     img: ../../img/people/people.jpeg
     desc: Research technician
 ---
@@ -65,6 +62,12 @@ Group:
 
 
 ## Alumni
+**Sean Nelson** (Postdoc, 2022-2026)
+  Current: Moderna
+  
+**Jordan Chervin** (Bioinformatics Analyst, 2022-2026)
+  Current: Axsome Therapeutics
+  
 **Dewey Wilbanks** (Research Technician, 2022-2024)
   Current: Medical Student at Hofstra/Northwell Zucker School of Medicine
   
