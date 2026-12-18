@@ -39,7 +39,7 @@ Group:
     img: ../../img/people/people.jpeg
     desc: Research technician
   - name: Jasmine Ho
-    img: ../../img/people/people.jpeg
+    img: ../../img/people/Jasmine.JPG
     desc: Research technician
 ---
 
